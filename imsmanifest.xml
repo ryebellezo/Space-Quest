@@ -1,0 +1,218 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<manifest identifier="Space_Quest_-_Cognitive_Flexibility" version="1.3" xmlns="http://www.imsglobal.org/xsd/imscp_v1p1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_v1p3" xmlns:adlseq="http://www.adlnet.org/xsd/adlseq_v1p3" xmlns:adlnav="http://www.adlnet.org/xsd/adlnav_v1p3" xmlns:imsss="http://www.imsglobal.org/xsd/imsss" xsi:schemaLocation="http://www.imsglobal.org/xsd/imscp_v1p1 imscp_v1p1.xsd
+                              http://www.adlnet.org/xsd/adlcp_v1p3 adlcp_v1p3.xsd
+                              http://www.adlnet.org/xsd/adlseq_v1p3 adlseq_v1p3.xsd
+                              http://www.adlnet.org/xsd/adlnav_v1p3 adlnav_v1p3.xsd
+                              http://www.imsglobal.org/xsd/imsss imsss_v1p0.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>2004 3rd Edition</schemaversion>
+    <adlcp:location>metadata.xml</adlcp:location>
+  </metadata>
+  <organizations default="Space_Quest_-_Cognitive_Flexibility_ORG">
+    <organization identifier="Space_Quest_-_Cognitive_Flexibility_ORG" adlseq:objectivesGlobalToSystem="false">
+      <title>Space Quest - Cognitive Flexibility</title>
+      <item identifier="Space_Quest_-_Cognitive_Flexibility_SCO" identifierref="_Space_Quest_-_Cognitive_Flexibility_RES" isvisible="true">
+        <title>Space Quest - Cognitive Flexibility</title>
+        <imsss:sequencing>
+          <imsss:deliveryControls tracked="true" completionSetByContent="true" objectiveSetByContent="true" />
+        </imsss:sequencing>
+      </item>
+      <metadata>
+        <adlcp:location>metadata.xml</adlcp:location>
+      </metadata>
+      <imsss:sequencing>
+        <imsss:controlMode choice="true" flow="true" />
+        <imsss:deliveryControls tracked="true" completionSetByContent="false" objectiveSetByContent="false" />
+      </imsss:sequencing>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="_Space_Quest_-_Cognitive_Flexibility_RES" type="webcontent" adlcp:scormType="sco" href="index_lms.html">
+      <file href="story_content/thumbnail.jpg" />
+      <file href="mobile/5h9NRTy9uCM.png" />
+      <file href="mobile/6JhROLiyEV3.png" />
+      <file href="mobile/6Z1e8Cciil1.png" />
+      <file href="mobile/65AIvrftzIo.png" />
+      <file href="mobile/6dqxgk3dtHb.png" />
+      <file href="story_content/5a3wHhqm3qm_44100_96_0.mp3" />
+      <file href="mobile/5eN4iLq1n4X.png" />
+      <file href="mobile/6nBTpTBf76G_P_29_16_116_112.jpg" />
+      <file href="mobile/6d86x9hg71Y_P_0_595_1199_604.png" />
+      <file href="mobile/6c7zwO0fnWc.png" />
+      <file href="mobile/5noli4le5vL.png" />
+      <file href="mobile/6TzO7T1QGpR.png" />
+      <file href="mobile/5rIRbfgZFRd.png" />
+      <file href="mobile/5w7f4r3lXrN.png" />
+      <file href="mobile/6WaRwkd4BxY.png" />
+      <file href="mobile/5ewa3NcZm3e.png" />
+      <file href="mobile/6eWXg2cAuIL.png" />
+      <file href="mobile/5cEaMMfCTdU.png" />
+      <file href="mobile/6d86x9hg71Y_P_0_2_1199_563.png" />
+      <file href="mobile/5cTpgSqAFUX.png" />
+      <file href="mobile/5YnVedyN5OD.png" />
+      <file href="mobile/6IvDC9pMEE9.png" />
+      <file href="mobile/5noli4le5vL_X.png" />
+      <file href="mobile/5y4NPb9cmBB.png" />
+      <file href="story_content/69AD2KXIGoH_44100_96_0.mp3" />
+      <file href="mobile/6KEeoX7dp1f.png" />
+      <file href="mobile/5rIRbfgZFRd_X.png" />
+      <file href="mobile/6a6qGHzwYzb.png" />
+      <file href="mobile/6ULjLXkhcCW.png" />
+      <file href="mobile/6BEw71myyMc.png" />
+      <file href="mobile/60Hcj4XjptW_X.png" />
+      <file href="mobile/5s5rHuE6Squ.png" />
+      <file href="mobile/5s5rHuE6Squ_X.png" />
+      <file href="mobile/6e0S0frwFAq.png" />
+      <file href="mobile/5ZgvMkOUdz5_C-10_RC8C8C4.png" />
+      <file href="mobile/5zpZtNXKjlI_C-10_RC8C8C4.png" />
+      <file href="mobile/6ZAv0kcMHR2_C-10_RC8C8C4.png" />
+      <file href="mobile/66MNfGKCs1L_C-10_RC8C8C4.png" />
+      <file href="mobile/5hliRnIAxZm_C-10_RC8C8C4.png" />
+      <file href="mobile/6XY7gDZsSPY_C-10_RC8C8C4.png" />
+      <file href="mobile/6MGHcLhDrka_C-10_RC8C8C4.png" />
+      <file href="mobile/5ypA9vDtcgg_C-10_RC8C8C4.png" />
+      <file href="mobile/6MUQq9Wt585_C-10_RC8C8C4.png" />
+      <file href="mobile/6HP1VZCz2Nz_C-10_RC8C8C4.png" />
+      <file href="mobile/6ASNxdJBnEj_C-10_RC8C8C4.png" />
+      <file href="mobile/67Q6meOBQNw_C-10_RC8C8C4.png" />
+      <file href="mobile/5wDoEioDXuQ_C-10_RC8C8C4.png" />
+      <file href="mobile/6YIRgQvCXSa_C-10_RC8C8C4.png" />
+      <file href="mobile/5xLQARuGhmq_C-10_RG.png" />
+      <file href="mobile/5gseRdh305H.gif" />
+      <file href="mobile/6BTYKWhryac.png" />
+      <file href="mobile/5cTpgSqAFUX_X.png" />
+      <file href="mobile/5yu1ApBhv9c.png" />
+      <file href="mobile/5oTeUHrvPIf.png" />
+      <file href="mobile/5YnVedyN5OD_Y.png" />
+      <file href="mobile/6jMTCNUbOvk.png" />
+      <file href="mobile/6gmdhTi6Nlc.png" />
+      <file href="mobile/5fBQABDlE4r_X.png" />
+      <file href="mobile/5nKAozNawnp.png" />
+      <file href="mobile/6rTob7GAJG0.png" />
+      <file href="mobile/6XfXsMDiqmy.png" />
+      <file href="mobile/5ZgvMkOUdz5_C-10_R93F2FF.png" />
+      <file href="mobile/5zpZtNXKjlI_C-10_R93F2FF.png" />
+      <file href="mobile/6ZAv0kcMHR2_C-10_R93F2FF.png" />
+      <file href="mobile/66MNfGKCs1L_C-10_R93F2FF.png" />
+      <file href="mobile/5hliRnIAxZm_C-10_R93F2FF.png" />
+      <file href="mobile/6XY7gDZsSPY_C-10_R93F2FF.png" />
+      <file href="mobile/6MGHcLhDrka_C-10_R93F2FF.png" />
+      <file href="mobile/5ypA9vDtcgg_C-10_R93F2FF.png" />
+      <file href="mobile/6MUQq9Wt585_C-10_R93F2FF.png" />
+      <file href="mobile/6HP1VZCz2Nz_C-10_R93F2FF.png" />
+      <file href="mobile/6ASNxdJBnEj_C-10_R93F2FF.png" />
+      <file href="mobile/67Q6meOBQNw_C-10_R93F2FF.png" />
+      <file href="mobile/5wDoEioDXuQ_C-10_R93F2FF.png" />
+      <file href="mobile/6YIRgQvCXSa_C-10_R93F2FF.png" />
+      <file href="mobile/5xLQARuGhmq_C-10_R93F2FF.png" />
+      <file href="mobile/5fX6cgmfUHe.gif" />
+      <file href="mobile/5eWk9ov4Moo.gif" />
+      <file href="mobile/6RrAl3TstnV.gif" />
+      <file href="mobile/5vvsbskFFMz.gif" />
+      <file href="story_content/6DeYBA19aBO_44100_96_0.mp3" />
+      <file href="story_content/6q1Ms3PgmPl_44100_96_0.mp3" />
+      <file href="story_content/61AeCnMnTmS_44100_96_0.mp3" />
+      <file href="mobile/6QoCMG4ndko.png" />
+      <file href="mobile/6GpUfmQ1kVy.png" />
+      <file href="mobile/6BHsMz1q00j.png" />
+      <file href="mobile/6dOLXFkIW0f.png" />
+      <file href="mobile/6VcRoy6eXrY.png" />
+      <file href="mobile/5tIYD30XnJ5.png" />
+      <file href="mobile/5cDfdpL4S2b.png" />
+      <file href="mobile/5lbcIuacn6Q.png" />
+      <file href="mobile/5tYuYQeCIAt.png" />
+      <file href="mobile/5YDefdzQA5d.png" />
+      <file href="mobile/6MUQq9Wt585.png" />
+      <file href="mobile/6eWXg2cAuIL_X.png" />
+      <file href="mobile/6mTbKKLAty8.png" />
+      <file href="story_content/5v2b18hO2yl_44100_96_0.mp3" />
+      <file href="story_content/6FN5QDEHKJR_44100_96_0.mp3" />
+      <file href="mobile/5ZgvMkOUdz5_C-10.png" />
+      <file href="mobile/5zpZtNXKjlI_C-10.png" />
+      <file href="mobile/6ZAv0kcMHR2_C-10.png" />
+      <file href="mobile/66MNfGKCs1L_C-10.png" />
+      <file href="mobile/5hliRnIAxZm_C-10.png" />
+      <file href="mobile/6XY7gDZsSPY_C-10.png" />
+      <file href="mobile/6MGHcLhDrka_C-10.png" />
+      <file href="mobile/5ypA9vDtcgg_C-10.png" />
+      <file href="mobile/6MUQq9Wt585_C-10.png" />
+      <file href="mobile/6HP1VZCz2Nz_C-10.png" />
+      <file href="mobile/6hEnzYScda6_C-10_R93F2FF.png" />
+      <file href="mobile/6hEnzYScda6_C-10.png" />
+      <file href="mobile/6hEnzYScda6_C-10_RC8C8C4.png" />
+      <file href="mobile/6ASNxdJBnEj_C-10.png" />
+      <file href="mobile/67Q6meOBQNw_C-10.png" />
+      <file href="mobile/5wDoEioDXuQ_C-10.png" />
+      <file href="mobile/6YIRgQvCXSa_C-10.png" />
+      <file href="mobile/5xLQARuGhmq_C-10.png" />
+      <file href="mobile/5xLQARuGhmq_C-10_RC8C8C4.png" />
+      <file href="mobile/5ypA9vDtcgg.png" />
+      <file href="mobile/5hliRnIAxZm.png" />
+      <file href="mobile/6HP1VZCz2Nz.png" />
+      <file href="mobile/5zpZtNXKjlI.png" />
+      <file href="mobile/5wDoEioDXuQ.png" />
+      <file href="mobile/5xLQARuGhmq.png" />
+      <file href="mobile/6ASNxdJBnEj.png" />
+      <file href="mobile/6MGHcLhDrka.png" />
+      <file href="mobile/6ZAv0kcMHR2.png" />
+      <file href="mobile/6XY7gDZsSPY.png" />
+      <file href="mobile/5ZgvMkOUdz5.png" />
+      <file href="mobile/66MNfGKCs1L.png" />
+      <file href="mobile/6YIRgQvCXSa.png" />
+      <file href="mobile/67Q6meOBQNw.png" />
+      <file href="mobile/5ib5jefKfzA.png" />
+      <file href="mobile/5UyRnwx65qX.png" />
+      <file href="mobile/69MNb0CTjQL.png" />
+      <file href="meta.xml" />
+      <file href="story_content/triggers.js" />
+      <file href="story_content/user.js" />
+      <file href="html5/data/css/output.min.css" />
+      <file href="html5/data/js/5cd9JyVquT7.js" />
+      <file href="html5/data/js/5njQfOCwpvt.js" />
+      <file href="html5/data/js/5pMxqmZdJ5G.js" />
+      <file href="html5/data/js/5seaZK6cAT3.js" />
+      <file href="html5/data/js/5tqq9VhKJSI.js" />
+      <file href="html5/data/js/5u1vTXLI0q0.js" />
+      <file href="html5/data/js/5xAvcsNsnJC.js" />
+      <file href="html5/data/js/60SkdedNL0l.js" />
+      <file href="html5/data/js/61pA9lmL43w.js" />
+      <file href="html5/data/js/62LE9mQaBYI.js" />
+      <file href="html5/data/js/65SfLJKTXBf.js" />
+      <file href="html5/data/js/66iewwHgVu8.js" />
+      <file href="html5/data/js/69ZY7KEnzeD.js" />
+      <file href="html5/data/js/6aoJzGmDenG.js" />
+      <file href="html5/data/js/6bMbimKTe9L.js" />
+      <file href="html5/data/js/6fCltFqZ50g.js" />
+      <file href="html5/data/js/6GNLH3TSG3o.js" />
+      <file href="html5/data/js/6ha1Fh4UQGn.js" />
+      <file href="html5/data/js/6JyABVPIf2b.js" />
+      <file href="html5/data/js/6KRvkfXQGIV.js" />
+      <file href="html5/data/js/6m0PdUTIYTu.js" />
+      <file href="html5/data/js/6MFE6m2MOIa.js" />
+      <file href="html5/data/js/6Q9ebsHfa0j.js" />
+      <file href="html5/data/js/6rfmEII43h9.js" />
+      <file href="html5/data/js/6TGfxElOYKV.js" />
+      <file href="html5/data/js/data.js" />
+      <file href="html5/data/js/frame.js" />
+      <file href="html5/data/js/paths.js" />
+      <file href="html5/lib/scripts/bootstrapper.min.js" />
+      <file href="html5/lib/scripts/frame.desktop.min.js" />
+      <file href="html5/lib/scripts/frame.mobile.min.js" />
+      <file href="html5/lib/scripts/slides.min.js" />
+      <file href="html5/lib/stylesheets/desktop.min.css" />
+      <file href="html5/lib/stylesheets/mobile.min.css" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-light.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff" />
+      <file href="analytics-frame.html" />
+      <file href="story.html" />
+      <file href="index_lms.html" />
+      <file href="lms/AICCComm.html" />
+      <file href="lms/blank.html" />
+      <file href="lms/browsersniff.js" />
+      <file href="lms/goodbye.html" />
+      <file href="lms/scormdriver.js" />
+    </resource>
+  </resources>
+</manifest>
